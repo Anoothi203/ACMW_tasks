@@ -1,0 +1,131 @@
+
+body{
+color: blueviolet;
+text-align: center;
+font-family:  Arial, Helvetica, sans-serif;
+font-size: 16px;
+font-weight: bold;
+/*same as above*/
+font: bold 20px arial, helvetica, sans-serif ;
+margin: 20px 0;
+background-color: black;
+}
+.clr{
+    clear: both;
+}
+.box-3 h1{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 500;
+    color: antiquewhite;
+
+}
+
+
+.container{
+    width: 100%;
+    margin: auto;
+    background-color:black;
+    padding: 10px;
+}
+
+.box-1{
+    color: aquamarine;
+    border: 5px pink solid ;
+    padding: 20px;
+      border-radius: 15px;
+       float: left;
+    width: 50%;
+    border: 10px solid pink;
+    padding: 10px;
+    box-sizing: border-box;
+    background-image:url('../bg1.jpg');
+}
+
+.box-3{
+    color: white;
+    border: 5px pink solid;
+    padding: 20px;
+    border-radius: 15px;
+     float: left;
+    width: 50%;
+    border: 10px solid pink;
+    padding: 10px;
+    box-sizing: border-box;
+    background-image:url('../food2.jpg');
+}
+.box-4{
+    color: blueviolet;
+    border: 5px pink solid;
+    padding: 20px;
+    border-radius: 15px;
+     float: left;
+    width: 50%;
+    border: 10px solid pink;
+    padding: 10px;
+    box-sizing: border-box;
+
+}.box-5{
+    color: coral;
+    border: 5px pink solid;
+    padding: 20px;
+    border-radius: 15px;
+     float: left;
+    width: 50%;
+    border: 10px solid pink;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.box-2{
+    color: aqua;
+    border: 5px pink solid;
+    padding: 20px;
+    border-radius: 15px;
+     float: left;
+    width: 50%;
+    border: 10px solid pink;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.box-6{
+    color: cornflowerblue;
+    border: 5px pink solid;
+    padding: 20px;
+    border-radius: 15px;
+     float: left;
+    width: 50%;
+    border: 10px solid pink;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.box{
+    float: left;
+    width: 40%;
+    border: 10px solid pink;
+    padding: 10px;
+    box-sizing: border-box;
+}
+#main-block{
+    float: left;
+    width:70%
+}
+
+#sidebar{
+    float: right;
+    width: 30%;
+    background-color: beige;
+    color: aliceblue;
+    padding: 15px;
+    box-sizing: border-box;
+}
+.p-box{
+    width: 800px;
+    height: 500px;
+    margin-top: 30px;
+}
+.my-list li:nth-child (even){
+    background: pink;
+
+}
+.my-list li:nth-child (odd){
+    background: grey;
+}
